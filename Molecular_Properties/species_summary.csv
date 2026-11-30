@@ -1,3 +1,6 @@
 Species,Charge,Multiplicity,Electronic_Degeneracy,Point_Group,Symmetry,DLPNO_Energy_Eh,DFT_ZPE_Eh,Rotational_A_cm-1,Rotational_B_cm-1,Rotational_C_cm-1,Number_of_Atoms,DFT_Method,DFT_Basis,Geometry_File,Validation_Status
 OH,0,2,TBD,C(inf)v,1, -75.6378,0.0084,0.0000,18.6262,18.6262,2,B3LYP,def2-TZVP,ORCA/Reactants/IRC_End_Optimization/OH.xyz,Pending
-CH4,
+CH4,0,1,TBD,C2,2,-40.4382,0.0446,5.2845,5.2833,5.2831,5,B3LYP,def2-TZVP,ORCA/Reactants/IRC_End_Optimization/CH4.xyz,Pending
+TS,0,2,TBD,C1,1,-116.0637,0.0505,4.0139,0.3034,0.2987,7,B3LYP,def2-TZVP,ORCA/TS_rerun/TS.xyz,Pending
+H2O,0,1,TBD,C2v,2,-76.3323,0.0211,27.5562,14.2811,9.4063,3,B3LYP,def2-TZVP,ORCA/Products/IRC_End_Optimization/H2O.xyz,Pending
+CH3,0,2,TBD,C2v,2,-39.7610,0.0297,9.5761,9.5694,4.7864,4,B3LYP,def2-TZVP,ORCA/Products/IRC_End_Optimization/CH3.xyz,Pending

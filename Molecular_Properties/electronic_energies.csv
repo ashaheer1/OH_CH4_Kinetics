@@ -1,11 +1,11 @@
 Species,Calculation,Method,Basis,Energy_Eh,Geometry_Source,Output_File
-OH,Optimization,B3LYP,def2-TZVP,-75.7349,IRC_End_Optimization,ORCA/Reactants/IRC_End_Optimization/OH.out
-OH,Single_Point,DLPNO-CCSD(T1), cc-pVTZ,-75.6378,IRC_End_Optimization,DLPNO/Reactants/OH_2test/OH.out
-CH4,Optimization,B3LYP,def2-TZVP,-40.5017,IRC_End_Optimization,ORCA/Reactants/IRC_End_Optimization/CH4.out
-CH4,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-40.4382,IRC_End_Optimization,DLPNO/Reactants/CH4/CH4.out
-TS,Optimization,B3LYP,def2-TZVP,-116.2322,IRC_End_Optimization,ORCA/TS_rerun/TS.out
-TS,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-116.0637,IRC_End_Optimization,DLPNO/TS/TS.out
-H2O,Optimization,B3LYP,def2-TZVP,-76.4261,IRC_End_Optimization,ORCA/Products/IRC_End_Optimization/H2O.out
-H2O,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-76.3323,IRC_End_Optimization,DLPNO/Products/H2O/H2O.out
-CH3,Optimization,B3LYP,def2-TZVP, -39.8266,IRC_End_Optimization,ORCA/Products/IRC_End_Optimization/CH3.out
-CH3,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-39.7610,IRC_End_Optimization,DLPNO/Products/CH3/CH3.out
+OH,Optimization,B3LYP,def2-TZVP,-75.734923521994,IRC_End_Optimization,ORCA/Reactants/IRC_End_Optimization/OH.out
+OH,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-75.637811098898,IRC_End_Optimization,DLPNO/Reactants/OH_2test/OH.out
+CH4,Optimization,B3LYP,def2-TZVP,-40.501677042315,IRC_End_Optimization,ORCA/Reactants/IRC_End_Optimization/CH4.out
+CH4,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-40.438236868582,IRC_End_Optimization,DLPNO/Reactants/CH4/CH4.out
+TS,Optimization,B3LYP,def2-TZVP,-116.232163963549,TS_rerun,ORCA/TS_rerun/TS.out
+TS,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-116.063684796148,TS_rerun,DLPNO/TS/TS.out
+H2O,Optimization,B3LYP,def2-TZVP,-76.426053965762,IRC_End_Optimization,ORCA/Products/IRC_End_Optimization/H2O.out
+H2O,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-76.332294029147,IRC_End_Optimization,DLPNO/Products/H2O/H2O.out
+CH3,Optimization,B3LYP,def2-TZVP,-39.826591815564,IRC_End_Optimization,ORCA/Products/IRC_End_Optimization/CH3.out
+CH3,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-39.761037368423,IRC_End_Optimization,DLPNO/Products/CH3/CH3.out

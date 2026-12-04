@@ -1,0 +1,6 @@
+For mess a conda environment was created and miniforge was installed. After the proect, I can use these codes to remove conda and the environment:
+
+rm -rf ~/miniforge3
+rm -rf ~/.conda
+rm -f ~/.condarc
+rm -f ~/Miniforge3-Linux-x86_64.sh

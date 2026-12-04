@@ -1,6 +1,6 @@
-Species,Charge,Multiplicity,Electronic_Degeneracy,Point_Group,Symmetry,DLPNO_Energy_Eh,DFT_ZPE_Eh,Rotational_A_cm-1,Rotational_B_cm-1,Rotational_C_cm-1,Number_of_Atoms,DFT_Method,DFT_Basis,Geometry_File,Validation_Status
-OH,0,2,TBD,C(inf)v,1, -75.6378,0.0084,0.0000,18.6262,18.6262,2,B3LYP,def2-TZVP,ORCA/Reactants/IRC_End_Optimization/OH.xyz,Pending
-CH4,0,1,TBD,C2,2,-40.4382,0.0446,5.2845,5.2833,5.2831,5,B3LYP,def2-TZVP,ORCA/Reactants/IRC_End_Optimization/CH4.xyz,Pending
-TS,0,2,TBD,C1,1,-116.0637,0.0505,4.0139,0.3034,0.2987,7,B3LYP,def2-TZVP,ORCA/TS_rerun/TS.xyz,Pending
-H2O,0,1,TBD,C2v,2,-76.3323,0.0211,27.5562,14.2811,9.4063,3,B3LYP,def2-TZVP,ORCA/Products/IRC_End_Optimization/H2O.xyz,Pending
-CH3,0,2,TBD,C2v,2,-39.7610,0.0297,9.5761,9.5694,4.7864,4,B3LYP,def2-TZVP,ORCA/Products/IRC_End_Optimization/CH3.xyz,Pending
+Species,Charge,Multiplicity,Electronic_Degeneracy,Electronic_Levels,Point_Group,Rot_Symmetry_Num,DLPNO_Energy_Eh,DFT_ZPE_Eh,Rotational_A_cm-1,Rotational_B_cm-1,Rotational_C_cm-1,Number_of_Atoms,DFT_Method,DFT_Basis,Geometry_File,Validation_Status
+OH,0,2,2,0.0:2|139.7:2,C(inf)v,1,-75.637811098898,0.00837232,0.0000,18.626256,18.626256,2,B3LYP,def2-TZVP,ORCA/Reactants/IRC_End_Optimization/OH.xyz,Pending
+CH4,0,1,1,0.0:1,Td,12,-40.438236868582,0.04455017,5.284458,5.283303,5.283127,5,B3LYP,def2-TZVP,ORCA/Reactants/IRC_End_Optimization/CH4.xyz,Pending
+TS,0,2,2,0.0:2,C1,1,-116.063684796148,0.05052701,4.013965,0.303416,0.298700,7,B3LYP,def2-TZVP,ORCA/TS_rerun/TS.xyz,Pending
+H2O,0,1,1,0.0:1,C2v,2,-76.332294029147,0.02114921,27.556245,14.281097,9.406272,3,B3LYP,def2-TZVP,ORCA/Products/IRC_End_Optimization/H2O.xyz,Pending
+CH3,0,2,2,0.0:2,D3h,6,-39.761037368423,0.02970283,9.576122,9.569382,4.786375,4,B3LYP,def2-TZVP,ORCA/Products/IRC_End_Optimization/CH3.xyz,Pending

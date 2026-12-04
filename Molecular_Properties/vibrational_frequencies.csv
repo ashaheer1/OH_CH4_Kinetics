@@ -24,9 +24,9 @@ TS,12,3061.18,False,ORCA/TS_rerun/TS.out
 TS,13,3179.37,False,ORCA/TS_rerun/TS.out
 TS,14,3181.83,False,ORCA/TS_rerun/TS.out
 TS,15,3726.13,False,ORCA/TS_rerun/TS.out
-H2O,1,1615.85,False,ORCA/Product/IRC_End_Optimization/H2O.out
-H2O,2,3781.43,False,ORCA/Product/IRC_End_Optimization/H2O.out
-H2O,3,3886.14,False,ORCA/Product/IRC_End_Optimization/H2O.out
+H2O,1,1615.85,False,ORCA/Products/IRC_End_Optimization/H2O.out
+H2O,2,3781.43,False,ORCA/Products/IRC_End_Optimization/H2O.out
+H2O,3,3886.14,False,ORCA/Products/IRC_End_Optimization/H2O.out
 CH3,1,537.49,False,ORCA/Products/IRC_End_Optimization/CH3.out
 CH3,2,1408.80,False,ORCA/Products/IRC_End_Optimization/CH3.out
 CH3,3,1409.22,False,ORCA/Products/IRC_End_Optimization/CH3.out

@@ -4,3 +4,9 @@ rm -rf ~/miniforge3
 rm -rf ~/.conda
 rm -f ~/.condarc
 rm -f ~/Miniforge3-Linux-x86_64.sh
+
+
+This is the source of MESS input:
+https://tcg.cse.anl.gov/papr/codes/mess/messmanual_3_23_16.pdf
+
+

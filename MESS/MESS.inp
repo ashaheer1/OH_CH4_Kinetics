@@ -1,0 +1,11 @@
+! This is the MESS input file. Anything with exclamation point is a comment
+! ----- global keywords -------
+TemperatureList[K]		300, 500, 1000, 1500, 2000
+PressureList[atm]		1
+CalculationMethod		direct
+ModelEnergyLimit[kcal/mol]	400 ! Typical value as written in the manual
+EnergyStepOverTemperature	0.2 ! Taken from Cavallotti's paper SI
+ExcessEnergyOverTemperature	30  ! Typical value is 30 or 40
+				!WellCutoff 10. Usual value is 10 but due tunneling it should be default value
+AtomDistanceMin[bohr]		1.5
+

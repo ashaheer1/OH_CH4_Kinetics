@@ -9,4 +9,5 @@ rm -f ~/Miniforge3-Linux-x86_64.sh
 This is the source of MESS input:
 https://tcg.cse.anl.gov/papr/codes/mess/messmanual_3_23_16.pdf
 
-
+N2 and O2 Lennard-Jones Parameters:
+https://doi.org/10.1007/s11085-009-9180-z

@@ -69,7 +69,94 @@ Model
 	    End
 	  GroundEnergy[kcal/mol] 0
 	End
+	
+	Barrier B1 R P			!TS, R is reactants and P is products
+	  RRHO
+	    Geometry[angstrom] 7
+	      O          -0.76910956630180     -0.78844165657765      0.67535701486624
+ 	      H          -0.48058995481194     -0.45095555550427      1.53991233085864
+ 	      C           0.71972192876927      0.71886311982515     -0.70288708606625
+ 	      H           1.28435240068199      1.27464687210049      0.04085717111772
+ 	      H          -0.02997580416524     -0.04310314466961     -0.10788990952943
+ 	      H           0.06135182299494      1.35178127847524     -1.29205546852906
+ 	      H           1.34640817283277      0.06936908635063     -1.30845305271787
+	    Core RigidRotor
+	      SymmetryFactor 1 !!!!!!!!!!!!!!!!!!!!! Need to double check
+	    End
+	    Frequences[1/cm] 14		! There is 14 real frequencies
+	      14.80
+	      358.16
+	      362.86
+	      729.61
+	      880.81
+	      1149.28
+	      1268.67
+	      1374.28
+	      1443.83
+	      1447.98
+	      3061.18
+	      3179.37
+	      3181.83
+	      3726.13
+	    End
+	  ElectronicLevels 1
+	    0.0		2
+	  End
+	  ZeroEnergy[kcal/mol] 6.254820744739845
+	  Tunneling Eckart
+	    ImaginaryFrequency[1/cm]	1002.24
+	    WellDepth[kcal/mol]		6.254820744739845
+	    WellDepth[kcal/mol]		18.399563859871705 		! It is relative to TS so basically 6.25 + 12.1447...
+	  End
+	End
+
+	Bimolecular P		!Products bimolecular
+	  Fragments H2O
+	    RRHO
+	      Geometries[angstrom] 3
+	        O          -0.86663952024545     -0.88552874075753      0.80847107950148
+ 	        H          -0.55660272422406     -0.52572061996236      1.64610165681847
+ 	        H          -0.38161775553049     -0.40327063928011      0.13068726368005
+	      Core RigidRotor
+	        SymmetryFactor 2
+	      End
+	      Frequencies[1/cm] 3
+	        1615.85
+	        3781.43
+	        3886.14
+	      End
+	      ElectronicLevels[1/cm] 1
+	        0.0	1
+	      End
+	      ZeroEnergy[kcal/mol] -12.14474311513186
+	    End
+	  Fragment CH3
+	    RRHO
+	      Geometries[angstrom] 4
+	        C           0.94999778902143      0.95194990652872     -0.90416509511400
+ 	        H           1.36871096265323      1.35948884007925      0.00320860680777
+	        H           0.07973362633290      1.40917171017684     -1.34941077534469
+ 	        H           1.40172762199244      0.08729954321519     -1.36566273634908
+	      Core RigidRotor
+	        SymmetryFactor 6
+	      End
+	      Frequencies[1/cm] 6
+		537.49
+		1408.80
+		1409.22
+		3110.54
+		3285.77
+		3286.21
+	      End
+	      ElectronicLevels[1/cm] 1
+		0.0	2
+	      End
+	      ZeroEnergy[kcal/mol] -12.14474311513186
+	  GroundEnergy[kcal/mol] -12.14474311513186 
+	End
+
 End
+
 
 
 

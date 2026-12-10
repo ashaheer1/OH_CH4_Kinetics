@@ -1,6 +1,6 @@
 ! This is the MESS input file. Anything with exclamation point is a comment
 ! ----- global keywords -------
-TemperatureList[K]		300, 500, 1000, 1500, 2000
+TemperatureList[K]		300 500 1000 1500 2000
 PressureList[atm]		1
 CalculationMethod		direct
 ModelEnergyLimit[kcal/mol]	400 ! Typical value as written in the manual
@@ -36,16 +36,14 @@ Model
 	      End
 	      Frequencies[1/cm] 1
 		3675.02
-	      End
 	      ElectronicLevels[1/cm] 2
 		0	2
 		139.7	2		!Spin Orbital for OH
-	      End
 	      ZeroEnergy[kcal/mol] 0
 	    End
 	  Fragment CH4
 	    RRHO
-	      Geomtery[angstrom] 5
+	      Geometry[angstrom] 5
 		C           0.74678178320981      0.74452574327830     -0.77000661513779
 		H           1.29861619086906      1.28922221897930     -0.00469245938748
   		H           0.06030298482433      0.04520413912066     -0.29393658834537
@@ -64,7 +62,8 @@ Model
 		3131.56
 		3131.58
 		3131.77
-	      End
+	      ElectronicLevels[1/cm] 1
+		0.0	1
 	      ZeroEnergy[kcal/mol] 0
 	    End
 	  GroundEnergy[kcal/mol] 0
@@ -83,7 +82,7 @@ Model
 	    Core RigidRotor
 	      SymmetryFactor 1 !!!!!!!!!!!!!!!!!!!!! Need to double check
 	    End
-	    Frequences[1/cm] 14		! There is 14 real frequencies
+	    Frequencies[1/cm] 14		! There is 14 real frequencies
 	      14.80
 	      358.16
 	      362.86
@@ -98,22 +97,21 @@ Model
 	      3179.37
 	      3181.83
 	      3726.13
+	    ElectronicLevels[1/cm] 1
+	      0.0		2
+	    ZeroEnergy[kcal/mol] 6.254820744739845
+	    Tunneling Eckart
+	      ImaginaryFrequency[1/cm]	1002.24
+	      WellDepth[kcal/mol]		6.254820744739845
+	      WellDepth[kcal/mol]		18.399563859871705 		! It is relative to TS so basically 6.25 + 12.1447...
 	    End
-	  ElectronicLevels 1
-	    0.0		2
-	  End
-	  ZeroEnergy[kcal/mol] 6.254820744739845
-	  Tunneling Eckart
-	    ImaginaryFrequency[1/cm]	1002.24
-	    WellDepth[kcal/mol]		6.254820744739845
-	    WellDepth[kcal/mol]		18.399563859871705 		! It is relative to TS so basically 6.25 + 12.1447...
 	  End
 	End
 
 	Bimolecular P		!Products bimolecular
-	  Fragments H2O
+	  Fragment H2O
 	    RRHO
-	      Geometries[angstrom] 3
+	      Geometry[angstrom] 3
 	        O          -0.86663952024545     -0.88552874075753      0.80847107950148
  	        H          -0.55660272422406     -0.52572061996236      1.64610165681847
  	        H          -0.38161775553049     -0.40327063928011      0.13068726368005
@@ -124,15 +122,13 @@ Model
 	        1615.85
 	        3781.43
 	        3886.14
-	      End
 	      ElectronicLevels[1/cm] 1
 	        0.0	1
-	      End
-	      ZeroEnergy[kcal/mol] -12.14474311513186
+	      ZeroEnergy[kcal/mol] 0
 	    End
 	  Fragment CH3
 	    RRHO
-	      Geometries[angstrom] 4
+	      Geometry[angstrom] 4
 	        C           0.94999778902143      0.95194990652872     -0.90416509511400
  	        H           1.36871096265323      1.35948884007925      0.00320860680777
 	        H           0.07973362633290      1.40917171017684     -1.34941077534469
@@ -147,31 +143,11 @@ Model
 		3110.54
 		3285.77
 		3286.21
-	      End
 	      ElectronicLevels[1/cm] 1
 		0.0	2
-	      End
-	      ZeroEnergy[kcal/mol] -12.14474311513186
+	      ZeroEnergy[kcal/mol] 0
+	    End
 	  GroundEnergy[kcal/mol] -12.14474311513186 
 	End
 
 End
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

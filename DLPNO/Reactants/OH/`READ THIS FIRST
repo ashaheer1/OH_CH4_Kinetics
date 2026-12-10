@@ -1,0 +1,1 @@
+This OH reactant DLPNO_CCSD(T) run is not complete. I used nprocs 4 which led to DLPNO "crashing". I did it again with nprocs 2 and it worked. Use OH_2test for further computation and results.

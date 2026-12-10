@@ -18,14 +18,14 @@ Model
 	    Power		0.85	!standard in papers
 	    ExponentCutoff	15	!Typical value
 	  End 
-	!CollisionFrequency		Not adding these for now but used N2 as bath gas 
-	!  LennardJones
-	!    Epsilon[1/cm]	69.36
-	!    Sigmas[angstrom]	3.667
-	!    Masses[amu]	28.014 33.05
-	!  End
+	CollisionFrequency		!Not adding these for now but used N2 as bath gas 
+	  LennardJones
+	    Epsilons[1/cm]	49.63 334.85 !Took values for CH3OH for now
+	    Sigmas[angstrom]	3.667 3.626
+	    Masses[amu]	28.014 33.05
+	  End
 
-	Bimolecular R			!Reactant bimolecular
+	Bimolecular R			
 	  Fragment OH
 	    RRHO
 	      Geometry[angstrom] 2
@@ -69,46 +69,7 @@ Model
 	  GroundEnergy[kcal/mol] 0
 	End
 	
-	Barrier B1 R P			!TS, R is reactants and P is products
-	  RRHO
-	    Geometry[angstrom] 7
-	      O          -0.76910956630180     -0.78844165657765      0.67535701486624
- 	      H          -0.48058995481194     -0.45095555550427      1.53991233085864
- 	      C           0.71972192876927      0.71886311982515     -0.70288708606625
- 	      H           1.28435240068199      1.27464687210049      0.04085717111772
- 	      H          -0.02997580416524     -0.04310314466961     -0.10788990952943
- 	      H           0.06135182299494      1.35178127847524     -1.29205546852906
- 	      H           1.34640817283277      0.06936908635063     -1.30845305271787
-	    Core RigidRotor
-	      SymmetryFactor 1 !!!!!!!!!!!!!!!!!!!!! Need to double check
-	    End
-	    Frequencies[1/cm] 14		! There is 14 real frequencies
-	      14.80
-	      358.16
-	      362.86
-	      729.61
-	      880.81
-	      1149.28
-	      1268.67
-	      1374.28
-	      1443.83
-	      1447.98
-	      3061.18
-	      3179.37
-	      3181.83
-	      3726.13
-	    ElectronicLevels[1/cm] 1
-	      0.0		2
-	    ZeroEnergy[kcal/mol] 6.254820744739845
-	    Tunneling Eckart
-	      ImaginaryFrequency[1/cm]	1002.24
-	      WellDepth[kcal/mol]		6.254820744739845
-	      WellDepth[kcal/mol]		18.399563859871705 		! It is relative to TS so basically 6.25 + 12.1447...
-	    End
-	  End
-	End
-
-	Bimolecular P		!Products bimolecular
+	Bimolecular P		
 	  Fragment H2O
 	    RRHO
 	      Geometry[angstrom] 3
@@ -150,4 +111,42 @@ Model
 	  GroundEnergy[kcal/mol] -12.14474311513186 
 	End
 
+	Barrier B1 R P			
+	  RRHO
+	    Geometry[angstrom] 7
+	      O          -0.76910956630180     -0.78844165657765      0.67535701486624
+ 	      H          -0.48058995481194     -0.45095555550427      1.53991233085864
+ 	      C           0.71972192876927      0.71886311982515     -0.70288708606625
+ 	      H           1.28435240068199      1.27464687210049      0.04085717111772
+ 	      H          -0.02997580416524     -0.04310314466961     -0.10788990952943
+ 	      H           0.06135182299494      1.35178127847524     -1.29205546852906
+ 	      H           1.34640817283277      0.06936908635063     -1.30845305271787
+	    Core RigidRotor
+	      SymmetryFactor 1 !!!!!!!!!!!!!!!!!!!!! Need to double check
+	    End
+	    Frequencies[1/cm] 14		! There is 14 real frequencies
+	      14.80
+	      358.16
+	      362.86
+	      729.61
+	      880.81
+	      1149.28
+	      1268.67
+	      1374.28
+	      1443.83
+	      1447.98
+	      3061.18
+	      3179.37
+	      3181.83
+	      3726.13
+	    ElectronicLevels[1/cm] 1
+	      0.0		2
+	    ZeroEnergy[kcal/mol] 6.254820744739845
+	    Tunneling Eckart
+	      ImaginaryFrequency[1/cm]	1002.24
+	      WellDepth[kcal/mol]		6.254820744739845
+	      WellDepth[kcal/mol]		18.399563859871705 		! It is relative to TS so basically 6.25 + 12.1447...
+	    End
+	  End
+	End
 End

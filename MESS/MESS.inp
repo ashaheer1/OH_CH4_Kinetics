@@ -25,49 +25,49 @@ Model
 	    Masses[amu]	28.014 33.05
 	  End
 
-	Bimolecular R			
-	  Fragment OH
-	    RRHO
-	      Geometry[angstrom] 2
-		O	    -0.94001632566297     -0.95856982028844      0.90936975273799
-		H 	    -0.52474367433703     -0.49296017971156      1.66116024726201
-	      Core RigidRotor
-		SymmetryFactor 1
-	      End
-	      Frequencies[1/cm] 1
-		3675.02
-	      ElectronicLevels[1/cm] 2
-		0	2
-		139.7	2		!Spin Orbital for OH
-	      ZeroEnergy[kcal/mol] 0
-	    End
-	  Fragment CH4
-	    RRHO
-	      Geometry[angstrom] 5
-		C           0.74678178320981      0.74452574327830     -0.77000661513779
-		H           1.29861619086906      1.28922221897930     -0.00469245938748
-  		H           0.06030298482433      0.04520413912066     -0.29393658834537
-  		H           0.18254189298370      1.44811870815069     -1.38120787759737
-  		H           1.44551714811310      0.19537919047105     -1.40023645953200
-	      Core RigidRotor
-		SymmetryFactor 12
-	      End
-	      Frequencies[1/cm] 9
-		1339.93
-		1340.07
-		1340.09
-		1555.27
-		1555.40
-		3029.59
-		3131.56
-		3131.58
-		3131.77
-	      ElectronicLevels[1/cm] 1
-		0.0	1
-	      ZeroEnergy[kcal/mol] 0
-	    End
-	  GroundEnergy[kcal/mol] 0
-	End
+	!Bimolecular R			
+	!  Fragment OH
+	!    RRHO
+	!      Geometry[angstrom] 2
+	!	O	    -0.94001632566297     -0.95856982028844      0.90936975273799
+	!	H 	    -0.52474367433703     -0.49296017971156      1.66116024726201
+	!      Core RigidRotor
+	!	SymmetryFactor 1
+	!      End
+	!      Frequencies[1/cm] 1
+	!	3675.02
+	!      ElectronicLevels[1/cm] 2
+	!	0	2
+	!	139.7	2		!Spin Orbital for OH
+	!      ZeroEnergy[kcal/mol] 0
+	!    End
+	!  Fragment CH4
+	!    RRHO
+	!      Geometry[angstrom] 5
+	!	C           0.74678178320981      0.74452574327830     -0.77000661513779
+	!	H           1.29861619086906      1.28922221897930     -0.00469245938748
+  	!	H           0.06030298482433      0.04520413912066     -0.29393658834537
+  	!	H           0.18254189298370      1.44811870815069     -1.38120787759737
+  	!	H           1.44551714811310      0.19537919047105     -1.40023645953200
+	!      Core RigidRotor
+	!	SymmetryFactor 12
+	!      End
+	!      Frequencies[1/cm] 9
+	!	1339.93
+	!	1340.07
+	!	1340.09
+	!	1555.27
+	!	1555.40
+	!	3029.59
+	!	3131.56
+	!	3131.58
+	!	3131.77
+	!      ElectronicLevels[1/cm] 1
+	!	0.0	1
+	!      ZeroEnergy[kcal/mol] 0
+	!    End
+	!  GroundEnergy[kcal/mol] 0
+	!End
 	
 	Bimolecular P		
 	  Fragment H2O

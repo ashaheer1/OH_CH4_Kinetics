@@ -148,5 +148,4 @@ Model
 	      WellDepth[kcal/mol]		18.399563859871705 		! It is relative to TS so basically 6.25 + 12.1447...
 	    End
 	  End
-	End
 End

@@ -1,0 +1,1 @@
+Do not use this Transition State run for further computation. Use TS_rerun. This was not as defiend and led to two imaginary frequencies. So I ran it again with more defined parameters and got one imaginary frequency in TS_rerun.

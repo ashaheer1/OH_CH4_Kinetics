@@ -9,3 +9,5 @@ H2O,Optimization,B3LYP,def2-TZVP,-76.426053965762,IRC_End_Optimization,ORCA/Prod
 H2O,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-76.332294029147,IRC_End_Optimization,DLPNO/Products/H2O/H2O.out
 CH3,Optimization,B3LYP,def2-TZVP,-39.826591815564,IRC_End_Optimization,ORCA/Products/IRC_End_Optimization/CH3.out
 CH3,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-39.761037368423,IRC_End_Optimization,DLPNO/Products/CH3/CH3.out
+W1,Optimization,B3LYP,def2-TZVP,-116.237179969781,IRC_End_Optimization,MESS/Well_Computation/restart_A/restart_A.out
+W1,Single_Point,DLPNO-CCSD(T1),cc-pVTZ,-116.077068241377,IRC_End_Optimization,MESS/Well_Computation/DLPNO/well_DLPNO.out

@@ -1,0 +1,495 @@
+Model::init:  starts
+   Model::ExponentialKernel::ExponentialKernel:  ... done
+   Model::LennardJonesCollision::LennardJonesCollision:  ... done
+   WELL: W1
+   Model::RRHO::RRHO:  starts
+      Model::new_core:  starts
+         Model::RigidRotor::RigidRotor:  starts
+            molecular geometry will be used to estimate rotational constants
+            rotational configuration: nonlinear
+            rotational constants[1/cm]:       4.13     0.182      0.18
+         Model::RigidRotor::RigidRotor:  done, cpu time[sec] = 0.696, elapsed time[sec] = 0
+      Model::new_core:  done, cpu time[sec] = 0.696, elapsed time[sec] = 0
+      ground state energy = -0.1 kcal/mol
+      interpolating states number/density starts
+         core state contribution ... done, cpu time[sec] = 0.00155, elapsed time[sec] = 0
+         electronic states contribution ... done, cpu time[sec] = 4.6e-05, elapsed time[sec] = 0
+         vibrational modes contribution ... done, cpu time[sec] = 0.000602, elapsed time[sec] = 0
+         effective power exponent at 400 kcal/mol = 14.3
+      interpolating states number/density done, cpu time[sec] = 0.0156, elapsed time[sec] = 0
+   Model::RRHO::RRHO:  done, cpu time[sec] = 0.712, elapsed time[sec] = 0
+   BIMOLECULAR: P
+   Model::Bimolecular::Bimolecular:  starts
+      Model::RRHO::RRHO:  starts
+         Model::new_core:  starts
+            Model::RigidRotor::RigidRotor:  starts
+               molecular geometry will be used to estimate rotational constants
+               rotational configuration: nonlinear
+               rotational constants[1/cm]:       27.6      14.3      9.41
+            Model::RigidRotor::RigidRotor:  done, cpu time[sec] = 3.1e-05, elapsed time[sec] = 0
+         Model::new_core:  done, cpu time[sec] = 3.5e-05, elapsed time[sec] = 0
+         ground state energy = 0 kcal/mol
+      Model::RRHO::RRHO:  done, cpu time[sec] = 5.3e-05, elapsed time[sec] = 0
+      Model::RRHO::RRHO:  starts
+         Model::new_core:  starts
+            Model::RigidRotor::RigidRotor:  starts
+               molecular geometry will be used to estimate rotational constants
+               rotational configuration: nonlinear
+               rotational constants[1/cm]:       9.58      9.57      4.79
+            Model::RigidRotor::RigidRotor:  done, cpu time[sec] = 9e-06, elapsed time[sec] = 0
+         Model::new_core:  done, cpu time[sec] = 1.3e-05, elapsed time[sec] = 0
+         ground state energy = 0 kcal/mol
+      Model::RRHO::RRHO:  done, cpu time[sec] = 3e-05, elapsed time[sec] = 0
+   Model::Bimolecular::Bimolecular:  done, cpu time[sec] = 0.000124, elapsed time[sec] = 0
+   BARRIER: B1
+   Model::RRHO::RRHO:  starts
+      Model::new_core:  starts
+         Model::RigidRotor::RigidRotor:  starts
+            molecular geometry will be used to estimate rotational constants
+            rotational configuration: nonlinear
+            rotational constants[1/cm]:       4.01     0.304     0.299
+         Model::RigidRotor::RigidRotor:  done, cpu time[sec] = 8e-06, elapsed time[sec] = 0
+      Model::new_core:  done, cpu time[sec] = 1.1e-05, elapsed time[sec] = 0
+      Model::EckartTunnel::EckartTunnel:  ... done
+      WARNING: ground state energy with tunneling correction, -0.1 kcal/mol, is lower than the ground state energy minimum,
+               -0.1 kcal/mol: adjusting the tunneling cutoff energy
+      ground state energy without tunneling correction = 6.3 kcal/mol
+      ground state energy with tunneling correction    = -0.1 kcal/mol
+      interpolating states number/density starts
+         core state contribution ... done, cpu time[sec] = 0.00116, elapsed time[sec] = 0
+         electronic states contribution ... done, cpu time[sec] = 4.5e-05, elapsed time[sec] = 0
+         vibrational modes contribution ... done, cpu time[sec] = 0.000562, elapsed time[sec] = 0
+         tunneling contribution ... done, cpu time[sec] = 0.589, elapsed time[sec] = 0
+         effective power exponent at 400 kcal/mol = 14.6
+      interpolating states number/density done, cpu time[sec] = 0.601, elapsed time[sec] = 0
+   Model::RRHO::RRHO:  done, cpu time[sec] = 0.601, elapsed time[sec] = 0
+   checking input ... done
+   setting connectivity ... done
+   Model::reset:  starts
+   Model::reset:  done, cpu time[sec] = 3e-06, elapsed time[sec] = 0
+Model::init:  done, cpu time[sec] = 1.31, elapsed time[sec] = 0
+partition functions (relative to the ground level, units - 1/cm3):
+  T\Q        W1       P_0       P_1        B1
+  100     5e+30  1.21e+26  1.79e+26  7.01e+35
+  200  4.35e+32   9.7e+26  1.46e+27  1.58e+32
+  300  7.53e+33  3.27e+27  5.24e+27  2.02e+32
+  400  6.28e+34  7.78e+27  1.36e+28  5.65e+32
+  500  3.49e+35  1.53e+28  2.94e+28  1.68e+33
+  600   1.5e+36  2.67e+28  5.72e+28   4.8e+33
+  700  5.44e+36  4.32e+28  1.03e+29   1.3e+34
+  800  1.73e+37  6.58e+28  1.76e+29  3.32e+34
+  900  5.01e+37   9.6e+28  2.87e+29  8.09e+34
+ 1000  1.34e+38  1.35e+29  4.54e+29  1.89e+35
+ 1100  3.36e+38  1.86e+29  6.96e+29  4.22e+35
+ 1200     8e+38   2.5e+29  1.04e+30  9.09e+35
+ 1300  1.82e+39  3.29e+29  1.53e+30   1.9e+36
+ 1400  3.96e+39  4.27e+29  2.21e+30  3.84e+36
+ 1500  8.34e+39  5.47e+29  3.14e+30  7.55e+36
+ 1600   1.7e+40  6.91e+29  4.39e+30  1.45e+37
+ 1700  3.37e+40  8.65e+29  6.07e+30  2.72e+37
+ 1800   6.5e+40  1.07e+30  8.29e+30  4.98e+37
+ 1900  1.23e+41  1.32e+30  1.12e+31  8.95e+37
+ 2000  2.26e+41  1.61e+30   1.5e+31  1.58e+38
+partition functions (relative to 0 kcal/mol, units - 1/cm3):
+  T\Q        W1        B1
+  100  1.28e+31   1.5e+22
+  200  6.95e+32  2.31e+25
+  300  1.03e+34   5.6e+27
+  400  7.93e+34  2.16e+29
+  500  4.21e+35   3.1e+30
+  600  1.76e+36  2.53e+31
+  700  6.22e+36  1.45e+32
+  800  1.95e+37   6.5e+32
+  900  5.56e+37  2.45e+33
+ 1000  1.47e+38   8.1e+33
+ 1100  3.66e+38  2.41e+34
+ 1200  8.64e+38   6.6e+34
+ 1300  1.95e+39  1.68e+35
+ 1400  4.23e+39  4.05e+35
+ 1500  8.87e+39  9.27e+35
+ 1600   1.8e+40  2.03e+36
+ 1700  3.56e+40  4.26e+36
+ 1800  6.85e+40  8.67e+36
+ 1900  1.29e+41  1.71e+37
+ 2000  2.37e+41  3.27e+37
+tunneling partition function correction factors & high pressure effective energy shifts (D), kcal/mol:
+  T\B        B1         D
+  100  1.09e+06     -2.76
+  200      13.9     -1.05
+  300       2.7    -0.592
+  400      1.69    -0.418
+  500      1.39    -0.324
+  600      1.25    -0.264
+  700      1.17    -0.223
+  800      1.13    -0.192
+  900       1.1    -0.168
+ 1000      1.08    -0.149
+ 1100      1.06    -0.134
+ 1200      1.05    -0.121
+ 1300      1.04     -0.11
+ 1400      1.04    -0.101
+ 1500      1.03   -0.0929
+ 1600      1.03   -0.0858
+ 1700      1.02   -0.0796
+ 1800      1.02   -0.0741
+ 1900      1.02   -0.0692
+ 2000      1.02   -0.0647
+rate calculation starts
+   MasterEquation::set:  starts
+      Temperature      = 300 K
+      Energy reference = 8.44e+03 1/cm
+      Energy step      = 41.7 1/cm
+      setting wells, barriers, and bimolecular starts
+         W1 Well: thermal energy = 3.5 kcal/mol
+         W1 Well: density of states done, elapsed time[sec] = 2.8e-05
+         W1 Well: collisional kernel bandwidth = 90
+         W1 Well: collisional energy transfer kernel done, elapsed time[sec] = 0.00195
+         W1 Well: relaxation modes basis done, elapsed time[sec] = 0.000525
+         W1 Well: kernel in relaxation modes basis done, elapsed time[sec] = 0.0216
+         W1 Well: relaxation eigenvalues done, elapsed time[sec] = 0.0183
+         W1 Well: minimal relaxation eigenvalue = 0.0678
+         W1 Well: maximal relaxation eigenvalue = 27.8
+         W1 Well:       grid size = 205
+         W1 Well:      real depth = -65 1/cm
+         W1 Well: effective depth = -105 1/cm
+         B1 Barrier:        grid size = 205
+         B1 Barrier:      real height = -65 1/cm
+         B1 Barrier: effective height = -105 1/cm
+      setting wells, barriers, and bimolecular done, cpu time[sec] = 0.0429, elapsed time[sec] = 1
+      Bound Species (D1/D2 - density of states at dissociation energy (DE)/reference energy):
+       Name  Depth     DE       *D1       *D2
+              1/cm   1/cm        cm        cm
+         W1   -105   -105      8.86  1.53e+12
+      Well-to-Bimolecular Barriers (N - number of states at the reference energy):
+       Name Height        *N
+              1/cm          
+         B1   -105  1.27e+11
+      Effective equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1  4.46e-27
+          P  2.24e+26         1
+      Real equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1  8.53e-31
+          P  1.17e+30         1
+   MasterEquation::set:  done, cpu time[sec] = 0.043, elapsed time[sec] = 1
+   MasterEquation::direct_diagonalization_method:  starts
+      Pressure = 1 atm	 Temperature = 300 K
+            Well    Collision, 1/sec
+              W1            8.42e+09
+      global relaxation matrix dimension = 205
+      setting global matrices ... done, cpu time[sec] = 0.00334, elapsed time[sec] = 0
+      diagonalizing global relaxation matrix ... done, cpu time[sec] = 0.0388, elapsed time[sec] = 0
+      microscopic rate coefficients (at reference energy) over collision frequency:
+           W1->P
+           0.295
+      eigenvector populations normalized:
+          L        *R        *P        W1
+          0   0.00514  0.000374         1
+      *R - eigenvalue over the relaxation limit
+      *P - eigenvector projection squared on the relaxation subspace (= 1 -F_ne)
+      eigenvector projections:
+          L        *Q        *P        W1
+          0  0.000361  0.000374        -1
+         *Z       ---       ---  3.34e+14
+      *Q - eigenvalue over the collision frequency in first well
+      *P - eigenvector projection squared on the relaxation subspace (= 1 - F_ne)
+      *Z - well partition function square root
+      isomers-to-bimolecular equilibrium coefficients (kappa matrix):
+        W\P         P
+         W1         0
+      projection error = 0.000374
+      Wa->Wb/Wb->Wa rate constants ratios:
+      Wb\Wa        W1
+         W1         1
+      W->P/P->W rate constants ratios:
+        P\W        W1
+          P         1
+      prompt isomerization/dissociation:
+      W\W,P,E        W1     Total         P
+           W1         1  0.000372  0.000372
+
+   MasterEquation::direct_diagonalization_method:  done, cpu time[sec] = 0.0539, elapsed time[sec] = 0
+   MasterEquation::set:  starts
+      Temperature      = 500 K
+      Energy reference = 1.26e+04 1/cm
+      Energy step      = 69.5 1/cm
+      setting wells, barriers, and bimolecular starts
+         W1 Well: thermal energy = 6.4 kcal/mol
+         W1 Well: density of states done, elapsed time[sec] = 0.000139
+         W1 Well: collisional kernel bandwidth = 84
+         W1 Well: collisional energy transfer kernel done, elapsed time[sec] = 0.00675
+         W1 Well: relaxation modes basis done, elapsed time[sec] = 0.00181
+         W1 Well: kernel in relaxation modes basis done, elapsed time[sec] = 0.0657
+         W1 Well: relaxation eigenvalues done, elapsed time[sec] = 0.00393
+         W1 Well: minimal relaxation eigenvalue = 0.0567
+         W1 Well: maximal relaxation eigenvalue = 26.7
+         W1 Well:       grid size = 183
+         W1 Well:      real depth = -65 1/cm
+         W1 Well: effective depth = -106 1/cm
+         B1 Barrier:        grid size = 183
+         B1 Barrier:      real height = -65 1/cm
+         B1 Barrier: effective height = -106 1/cm
+      setting wells, barriers, and bimolecular done, cpu time[sec] = 0.0788, elapsed time[sec] = 0
+      Bound Species (D1/D2 - density of states at dissociation energy (DE)/reference energy):
+       Name  Depth     DE       *D1       *D2
+              1/cm   1/cm        cm        cm
+         W1   -106   -106      77.6  5.02e+13
+      Well-to-Bimolecular Barriers (N - number of states at the reference energy):
+       Name Height        *N
+              1/cm          
+         B1   -106  7.98e+12
+      Effective equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1  1.44e-23
+          P  6.94e+22         1
+      Real equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1  4.59e-27
+          P  2.18e+26         1
+   MasterEquation::set:  done, cpu time[sec] = 0.0789, elapsed time[sec] = 0
+   MasterEquation::direct_diagonalization_method:  starts
+      Pressure = 1 atm	 Temperature = 500 K
+            Well    Collision, 1/sec
+              W1            5.48e+09
+      global relaxation matrix dimension = 183
+      setting global matrices ... done, cpu time[sec] = 0.00249, elapsed time[sec] = 0
+      diagonalizing global relaxation matrix ... done, cpu time[sec] = 0.0179, elapsed time[sec] = 0
+      microscopic rate coefficients (at reference energy) over collision frequency:
+           W1->P
+           0.869
+      eigenvector populations normalized:
+          L        *R        *P        W1
+          0     0.122    0.0418         1
+      *R - eigenvalue over the relaxation limit
+      *P - eigenvector projection squared on the relaxation subspace (= 1 -F_ne)
+      eigenvector projections:
+          L        *Q        *P        W1
+          0   0.00845    0.0418    -0.979
+         *Z       ---       ---  1.38e+14
+      *Q - eigenvalue over the collision frequency in first well
+      *P - eigenvector projection squared on the relaxation subspace (= 1 - F_ne)
+      *Z - well partition function square root
+      isomers-to-bimolecular equilibrium coefficients (kappa matrix):
+        W\P         P
+         W1         0
+      projection error = 0.0418
+      Wa->Wb/Wb->Wa rate constants ratios:
+      Wb\Wa        W1
+         W1         1
+      W->P/P->W rate constants ratios:
+        P\W        W1
+          P      1.04
+      prompt isomerization/dissociation:
+      W\W,P,E        W1     Total         P
+           W1     0.958    0.0415    0.0415
+
+   MasterEquation::direct_diagonalization_method:  done, cpu time[sec] = 0.0252, elapsed time[sec] = 0
+   MasterEquation::set:  starts
+      Temperature      = 1e+03 K
+      Energy reference = 2.3e+04 1/cm
+      Energy step      = 139 1/cm
+      setting wells, barriers, and bimolecular starts
+         W1 Well: thermal energy = 15.9 kcal/mol
+         W1 Well: density of states done, elapsed time[sec] = 0.000133
+         W1 Well: collisional kernel bandwidth = 76
+         W1 Well: collisional energy transfer kernel done, elapsed time[sec] = 0.00551
+         W1 Well: relaxation modes basis done, elapsed time[sec] = 0.00132
+         W1 Well: kernel in relaxation modes basis done, elapsed time[sec] = 0.0491
+         W1 Well: relaxation eigenvalues done, elapsed time[sec] = 0.00314
+         W1 Well: minimal relaxation eigenvalue = 0.00665
+         W1 Well: maximal relaxation eigenvalue = 46.8
+         W1 Well:       grid size = 167
+         W1 Well:      real depth = -65 1/cm
+         W1 Well: effective depth = -175 1/cm
+         B1 Barrier:        grid size = 167
+         B1 Barrier:      real height = -65 1/cm
+         B1 Barrier: effective height = -175 1/cm
+      setting wells, barriers, and bimolecular done, cpu time[sec] = 0.0597, elapsed time[sec] = 0
+      Bound Species (D1/D2 - density of states at dissociation energy (DE)/reference energy):
+       Name  Depth     DE       *D1       *D2
+              1/cm   1/cm        cm        cm
+         W1   -175   -175      79.2  2.21e+16
+      Well-to-Bimolecular Barriers (N - number of states at the reference energy):
+       Name Height        *N
+              1/cm          
+         B1   -175  7.32e+15
+      Effective equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1  8.33e-21
+          P   1.2e+20         1
+      Real equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1  5.31e-24
+          P  1.88e+23         1
+   MasterEquation::set:  done, cpu time[sec] = 0.0598, elapsed time[sec] = 0
+   MasterEquation::direct_diagonalization_method:  starts
+      Pressure = 1 atm	 Temperature = 1e+03 K
+            Well    Collision, 1/sec
+              W1             3.3e+09
+      global relaxation matrix dimension = 167
+      setting global matrices ... done, cpu time[sec] = 0.00213, elapsed time[sec] = 0
+      diagonalizing global relaxation matrix ... done, cpu time[sec] = 0.0136, elapsed time[sec] = 0
+      microscopic rate coefficients (at reference energy) over collision frequency:
+           W1->P
+            3.01
+      eigenvector populations normalized:
+          L        *R        *P        W1
+          0     0.899      0.96         1
+      *R - eigenvalue over the relaxation limit
+      *P - eigenvector projection squared on the relaxation subspace (= 1 -F_ne)
+      eigenvector projections:
+          L        *Q        *P        W1
+          0   0.00727      0.96    -0.201
+         *Z       ---       ---  2.26e+14
+      *Q - eigenvalue over the collision frequency in first well
+      *P - eigenvector projection squared on the relaxation subspace (= 1 - F_ne)
+      *Z - well partition function square root
+      dimension of the chemical subspace = 0
+      isomers-to-bimolecular equilibrium coefficients (kappa matrix):
+        W\P         P
+         W1         1
+      prompt isomerization/dissociation:
+      W\W,P,E     Total         P
+           W1         1     0.994
+
+   MasterEquation::direct_diagonalization_method:  done, cpu time[sec] = 0.0175, elapsed time[sec] = 0
+   MasterEquation::set:  starts
+      Temperature      = 1.5e+03 K
+      Energy reference = 3.35e+04 1/cm
+      Energy step      = 209 1/cm
+      setting wells, barriers, and bimolecular starts
+         W1 Well: thermal energy = 28.1 kcal/mol
+         W1 Well: density of states done, elapsed time[sec] = 0.000148
+         W1 Well: collisional kernel bandwidth = 71
+         W1 Well: collisional energy transfer kernel done, elapsed time[sec] = 0.005
+         W1 Well: relaxation modes basis done, elapsed time[sec] = 0.00122
+         W1 Well: kernel in relaxation modes basis done, elapsed time[sec] = 0.0449
+         W1 Well: relaxation eigenvalues done, elapsed time[sec] = 0.00274
+         W1 Well: minimal relaxation eigenvalue = 0.0212
+         W1 Well: maximal relaxation eigenvalue = 39.2
+         W1 Well:       grid size = 161
+         W1 Well:      real depth = -65 1/cm
+         W1 Well: effective depth = -106 1/cm
+         B1 Barrier:        grid size = 161
+         B1 Barrier:      real height = -65 1/cm
+         B1 Barrier: effective height = -106 1/cm
+      setting wells, barriers, and bimolecular done, cpu time[sec] = 0.0545, elapsed time[sec] = 0
+      Bound Species (D1/D2 - density of states at dissociation energy (DE)/reference energy):
+       Name  Depth     DE       *D1       *D2
+              1/cm   1/cm        cm        cm
+         W1   -106   -106  3.54e+03  1.57e+18
+      Well-to-Bimolecular Barriers (N - number of states at the reference energy):
+       Name Height        *N
+              1/cm          
+         B1   -106  7.33e+17
+      Effective equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1  9.21e-20
+          P  1.09e+19         1
+      Real equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1   8.8e-23
+          P  1.14e+22         1
+   MasterEquation::set:  done, cpu time[sec] = 0.0546, elapsed time[sec] = 0
+   MasterEquation::direct_diagonalization_method:  starts
+      Pressure = 1 atm	 Temperature = 1.5e+03 K
+            Well    Collision, 1/sec
+              W1            2.52e+09
+      global relaxation matrix dimension = 161
+      setting global matrices ... done, cpu time[sec] = 0.00191, elapsed time[sec] = 0
+      diagonalizing global relaxation matrix ... done, cpu time[sec] = 0.0121, elapsed time[sec] = 0
+      microscopic rate coefficients (at reference energy) over collision frequency:
+           W1->P
+            5.55
+      eigenvector populations normalized:
+          L        *R        *P        W1
+          0      0.93     0.993         1
+      *R - eigenvalue over the relaxation limit
+      *P - eigenvector projection squared on the relaxation subspace (= 1 -F_ne)
+      eigenvector projections:
+          L        *Q        *P        W1
+          0    0.0383     0.993    0.0823
+         *Z       ---       ---  6.24e+14
+      *Q - eigenvalue over the collision frequency in first well
+      *P - eigenvector projection squared on the relaxation subspace (= 1 - F_ne)
+      *Z - well partition function square root
+      dimension of the chemical subspace = 0
+      isomers-to-bimolecular equilibrium coefficients (kappa matrix):
+        W\P         P
+         W1         1
+      prompt isomerization/dissociation:
+      W\W,P,E     Total         P
+           W1         1     0.994
+
+   MasterEquation::direct_diagonalization_method:  done, cpu time[sec] = 0.0155, elapsed time[sec] = 0
+   MasterEquation::set:  starts
+      Temperature      = 2e+03 K
+      Energy reference = 4.39e+04 1/cm
+      Energy step      = 278 1/cm
+      setting wells, barriers, and bimolecular starts
+         W1 Well: thermal energy = 41.8 kcal/mol
+         W1 Well: density of states done, elapsed time[sec] = 0.000161
+         W1 Well: collisional kernel bandwidth = 68
+         W1 Well: collisional energy transfer kernel done, elapsed time[sec] = 0.00515
+         W1 Well: relaxation modes basis done, elapsed time[sec] = 0.0012
+         W1 Well: kernel in relaxation modes basis done, elapsed time[sec] = 0.0424
+         W1 Well: relaxation eigenvalues done, elapsed time[sec] = 0.00276
+         W1 Well: minimal relaxation eigenvalue = 0.000274
+         W1 Well: maximal relaxation eigenvalue = 64.8
+         W1 Well:       grid size = 159
+         W1 Well:      real depth = -65 1/cm
+         W1 Well: effective depth = -314 1/cm
+         B1 Barrier:        grid size = 159
+         B1 Barrier:      real height = -65 1/cm
+         B1 Barrier: effective height = -314 1/cm
+      setting wells, barriers, and bimolecular done, cpu time[sec] = 0.0522, elapsed time[sec] = 0
+      Bound Species (D1/D2 - density of states at dissociation energy (DE)/reference energy):
+       Name  Depth     DE       *D1       *D2
+              1/cm   1/cm        cm        cm
+         W1   -314   -314      78.5  4.31e+19
+      Well-to-Bimolecular Barriers (N - number of states at the reference energy):
+       Name Height        *N
+              1/cm          
+         B1   -314  2.46e+19
+      Effective equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1  3.62e-19
+          P  2.76e+18         1
+      Real equilibrium constants(bimolecular units - cm^3):
+        Q/Q        W1         P
+         W1         1  4.62e-22
+          P  2.16e+21         1
+   MasterEquation::set:  done, cpu time[sec] = 0.0522, elapsed time[sec] = 0
+   MasterEquation::direct_diagonalization_method:  starts
+      Pressure = 1 atm	 Temperature = 2e+03 K
+            Well    Collision, 1/sec
+              W1            2.09e+09
+      global relaxation matrix dimension = 159
+      setting global matrices ... done, cpu time[sec] = 0.00183, elapsed time[sec] = 0
+      diagonalizing global relaxation matrix ... done, cpu time[sec] = 0.0119, elapsed time[sec] = 0
+      microscopic rate coefficients (at reference energy) over collision frequency:
+           W1->P
+            8.19
+      eigenvector populations normalized:
+          L        *R        *P        W1
+          0     0.885         1         1
+      *R - eigenvalue over the relaxation limit
+      *P - eigenvector projection squared on the relaxation subspace (= 1 -F_ne)
+      eigenvector projections:
+          L        *Q        *P        W1
+          0   0.00199         1  -0.00841
+         *Z       ---       ---  1.73e+15
+      *Q - eigenvalue over the collision frequency in first well
+      *P - eigenvector projection squared on the relaxation subspace (= 1 - F_ne)
+      *Z - well partition function square root
+      dimension of the chemical subspace = 0
+      isomers-to-bimolecular equilibrium coefficients (kappa matrix):
+        W\P         P
+         W1         1
+      prompt isomerization/dissociation:
+      W\W,P,E     Total         P
+           W1         1     0.994
+
+   MasterEquation::direct_diagonalization_method:  done, cpu time[sec] = 0.0154, elapsed time[sec] = 0
+rate calculation done, cpu time[sec] = 0.417, elapsed time[sec] = 1

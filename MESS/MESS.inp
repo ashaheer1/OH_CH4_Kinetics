@@ -31,7 +31,7 @@ Model
 	!      Geometry[angstrom] 2
 	!	O	    -0.94001632566297     -0.95856982028844      0.90936975273799
 	!	H 	    -0.52474367433703     -0.49296017971156      1.66116024726201
-	!      Core RigidRotor
+	!     Core RigidRotor
 	!	SymmetryFactor 1
 	!      End
 	!      Frequencies[1/cm] 1
@@ -43,7 +43,7 @@ Model
 	!    End
 	!  Fragment CH4
 	!    RRHO
-	!      Geometry[angstrom] 5
+	!     Geometry[angstrom] 5
 	!	C           0.74678178320981      0.74452574327830     -0.77000661513779
 	!	H           1.29861619086906      1.28922221897930     -0.00469245938748
   	!	H           0.06030298482433      0.04520413912066     -0.29393658834537
@@ -68,6 +68,42 @@ Model
 	!    End
 	!  GroundEnergy[kcal/mol] 0
 	!End
+
+	Well W1
+	  Species
+	    RRHO
+	      Geometry[angstrom] 7
+	        O          -0.77841989955042     -0.95245554597031      1.05464834860328
+		H          -0.81341788006699     -0.09001221667078      1.51170839174347
+		C           0.95721148406365      0.89772091244106     -1.05495843318156
+		H           1.55109997056511      1.21679415029871     -0.19879171890029
+		H           0.37783363956541      0.01016489764213     -0.79394244614495
+		H           0.28224194269617      1.69946528989101     -1.35295768096052
+		H           1.62229825562705      0.65565779596816     -1.88327344315941
+	      Core RigidRotor
+	        SymmetryFactor 1
+	      End
+	      Frequencies[1/cm] 15
+	     	24.95
+	      	32.87
+	      	57.74
+	      	76.34
+	      	184.90
+	      	1332.20
+    	      	1334.06
+	      	1344.18
+	      	1541.97
+	      	1554.17
+	      	3017.76
+	      	3106.79
+	      	3128.96
+	      	3131.60
+	      	3679.54
+	      ElectronicLevels[1/cm] 1
+	      	0.0	2
+	      ZeroEnergy[kcal/mol] -0.185990
+	    End
+	End
 	
 	Bimolecular P		
 	  Fragment H2O
@@ -111,7 +147,7 @@ Model
 	  GroundEnergy[kcal/mol] -12.14474311513186 
 	End
 
-	Barrier B1 R P			
+	Barrier B1 W1 P			
 	  RRHO
 	    Geometry[angstrom] 7
 	      O          -0.76910956630180     -0.78844165657765      0.67535701486624
@@ -122,7 +158,7 @@ Model
  	      H           0.06135182299494      1.35178127847524     -1.29205546852906
  	      H           1.34640817283277      0.06936908635063     -1.30845305271787
 	    Core RigidRotor
-	      SymmetryFactor 1 !!!!!!!!!!!!!!!!!!!!! Need to double check
+	      SymmetryFactor 1 
 	    End
 	    Frequencies[1/cm] 14		! There is 14 real frequencies
 	      14.80
@@ -144,8 +180,8 @@ Model
 	    ZeroEnergy[kcal/mol] 6.254820744739845
 	    Tunneling Eckart
 	      ImaginaryFrequency[1/cm]	1002.24
-	      WellDepth[kcal/mol]		6.254820744739845
-	      WellDepth[kcal/mol]		18.399563859871705 		! It is relative to TS so basically 6.25 + 12.1447...
+	      WellDepth[kcal/mol]		6.440811		!This welldepth is TS - W1
+	      WellDepth[kcal/mol]		18.399564 		!This welldepth is TS - P
 	    End
 	  End
 End

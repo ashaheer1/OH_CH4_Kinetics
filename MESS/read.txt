@@ -11,3 +11,9 @@ https://tcg.cse.anl.gov/papr/codes/mess/messmanual_3_23_16.pdf
 
 N2 and O2 Lennard-Jones Parameters:
 https://doi.org/10.1007/s11085-009-9180-z
+
+Possible paper to check rate constant against:
+https://doi.org/10.5194/acp-3-2233-2003
+
+and MAYBE this paper:
+https://doi.org/10.1021/jp040679j
